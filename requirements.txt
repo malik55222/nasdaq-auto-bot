@@ -1,1 +1,1 @@
-python nasdaq_session_auto_bot-v2.py
+
